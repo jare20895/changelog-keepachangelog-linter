@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: changelog-keepachangelog-linter
+abstract: "Lint CHANGELOG.md files against Keep a Changelog structure, version ordering, dates, and link references."
+authors:
+  - name: "Justin Are"
+license: MIT
+repository-code: https://github.com/jare20895/changelog-keepachangelog-linter
