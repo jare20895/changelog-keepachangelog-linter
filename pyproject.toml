@@ -1,0 +1,42 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "changelog-keepachangelog-linter"
+version = "0.1.0"
+description = "Lint CHANGELOG.md files against the Keep a Changelog structure, SemVer ordering, dates, and link references."
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Justin Are" }]
+requires-python = ">=3.11"
+keywords = ["changelog", "keep-a-changelog", "semver", "release", "markdown", "lint", "cli"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.11",
+    "Topic :: Software Development :: Documentation",
+]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=8", "ruff>=0.5"]
+
+[project.urls]
+Homepage = "https://github.com/jare20895/changelog-keepachangelog-linter"
+Issues = "https://github.com/jare20895/changelog-keepachangelog-linter/issues"
+
+[project.scripts]
+changelog-keepachangelog-linter = "changelog_keepachangelog_linter.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+
+[tool.ruff]
+target-version = "py311"
+line-length = 120
